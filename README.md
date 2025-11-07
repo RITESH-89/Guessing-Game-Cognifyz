@@ -40,6 +40,8 @@ Guessing-Game-Cognifyz/
 
 ## 📤OUTPUT
 
-<img width="266" height="148" alt="Screenshot 2025-11-07 190808" src="https://github.com/user-attachments/assets/8a0d47d2-897c-493a-9eca-9b472f61c100" />
-<img width="448" height="428" alt="Screenshot 2025-11-07 190743" src="https://github.com/user-attachments/assets/db668b12-98a9-4cde-8652-588c4d945a0a" />
 <img width="448" height="423" alt="Screenshot 2025-11-07 190720" src="https://github.com/user-attachments/assets/b698a278-3d17-4b0a-a365-e36a1153bcc9" />
+<img width="448" height="428" alt="Screenshot 2025-11-07 190743" src="https://github.com/user-attachments/assets/db668b12-98a9-4cde-8652-588c4d945a0a" />
+<img width="266" height="148" alt="Screenshot 2025-11-07 190808" src="https://github.com/user-attachments/assets/8a0d47d2-897c-493a-9eca-9b472f61c100" />
+
+
